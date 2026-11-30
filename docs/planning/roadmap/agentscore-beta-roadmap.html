@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AgentScore Roadmap - Beta Onboarding, Quality Gate and Self-Improvement</title>
+<title>AgentScore Roadmap - Stimulation Testing, Quality Gate and Self-Serve Onboarding</title>
 <style>
   :root {
     --bg: #f5f7fb;
@@ -150,8 +150,8 @@
 <header>
   <div class="wrap" style="padding-bottom:0">
     <h1>AgentScore Roadmap</h1>
-    <p>Beta onboarding, quality gate and self-improvement</p>
-    <div class="meta">Last updated 11-11-2026 &middot; Horizons: Now / Next / Later</div>
+    <p>Stimulation testing, quality gate and self-serve onboarding</p>
+    <div class="meta">Last updated 11-30-2026 &middot; Horizons: Now / Next / Later</div>
   </div>
 </header>
 
@@ -164,39 +164,38 @@
     </div>
     <div class="card">
       <h3>North star</h3>
-      <p>Get as many users, including internal users, as possible using AgentScore regularly. The product must prove its value: users must actually use it and benefit from it. Onboarding should be so straightforward that the next action is never in question, and the user reaches a score they can act on as quickly as possible.</p>
+      <p>Get as many users, including internal users, as possible using AgentScore regularly. The product must prove its value: users must actually use it and benefit from it. Onboarding should be so straightforward that the next action is never in question, and the user reaches a score they can act on as quickly as possible. The three bets: stimulation testing (top priority), a simple quality gate that can stop a release in CI, and self-serve onboarding with no person in the loop.</p>
     </div>
   </section>
 
   <!-- ================= USER FLOW ================= -->
   <h2 class="section">Target user flow</h2>
-  <p class="sub">Steps 2 to 5 are Now, including the quality gate (step 4). Step 1 (Trident sign-in), steps 6 to 9 and step 10 (CI go / no-go) are Next, and steps 6 to 9 repeat until the score meets the ship bar. Steps 11 and 12 are Later. Internal coverage of Tricentis agents is Now and is not a numbered step. App usability, the JEV / decision model, and session grouping are Next and are not numbered steps. The previous self-improvement loop is marked done and is not on this diagram. Steps 4 and 10 are new on 11-11.</p>
+  <p class="sub">Steps 5, 1, 2 and 3 (self-serve onboarding), steps 8 to 11 (stimulation testing), step 16 (quality gate) and step 17 (CI check) are Now. Steps 8 to 11 repeat until the score meets the ship bar, and the three stimulation stages can overlap. Step 4 (workflow view) is Next. Steps 14 and 15 are Later. Internal coverage of Tricentis agents is Now and is not a numbered step. App usability, the JEV / decision model, and session grouping are Next and are not numbered steps. Step numbers match the markdown roadmap. Step 5 is new on 11-30, and steps 9 to 11 and 17 are reworded.</p>
 
   <section class="card flow">
 
-    <div class="phase next">
-      <div class="phase-head"><span class="tag">Next</span><span class="name">Trident sign-in</span><span class="range">Step 1</span></div>
-      <div class="steps">
-        <div class="step"><span class="n">1</span>User signs in with Trident</div>
-      </div>
-    </div>
-
-    <div class="down"><span class="stem" style="background:var(--next)"></span><span class="head" style="border-top-color:var(--next)"></span><span class="lbl" style="color:var(--next-ink)">Then the first session</span></div>
-
     <div class="phase now">
-      <div class="phase-head"><span class="tag">Now</span><span class="name">First session, quality gate and workflows</span><span class="range">Steps 2 to 5</span></div>
+      <div class="phase-head"><span class="tag">Now</span><span class="name">Self-serve onboarding and quality gate</span><span class="range">Steps 5, 1, 2, 3, 16</span></div>
       <div class="steps">
+        <div class="step wide"><span class="n">5</span>New user signs up on their own. No manual approval of the Labs signup</div>
+        <div class="step"><span class="n">1</span>User signs in with Tricentis One</div>
         <div class="step wide"><span class="n">2</span>First login goes to the MCP connection step. Every screen shows one next action</div>
         <div class="step"><span class="n">3</span>User reads the first score and advice</div>
-        <div class="step wide"><span class="n">4</span>User sets gate conditions and reads open, closed or not enough data</div>
-        <div class="step wide"><span class="n">5</span>A multi-agent flow is shown as one workflow</div>
+        <div class="step wide"><span class="n">16</span>User sets gate conditions in a simple form and reads open, closed or not enough data</div>
       </div>
       <p class="loopnote">Also Now, and not a numbered step: every internal Tricentis agent is scored. No AgentScore product work.</p>
     </div>
 
+    <div class="phase next">
+      <div class="phase-head"><span class="tag">Next</span><span class="name">Workflow view</span><span class="range">Step 4</span></div>
+      <div class="steps">
+        <div class="step wide"><span class="n">4</span>A multi-agent flow is shown as one workflow</div>
+      </div>
+    </div>
+
     <div class="down"><span class="stem"></span><span class="head"></span><span class="lbl">After the first score</span></div>
 
-    <div class="loopwrap"><svg viewBox="0 0 1360 580" role="img" aria-label="Stimulation testing loop, then a CI go / no-go, gains and a report">
+    <div class="loopwrap"><svg viewBox="0 0 1360 580" role="img" aria-label="Stimulation testing loop, then a CI check, gains and a report">
 <defs>
 <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4c5fd5"/></marker>
 <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7b86a6"/></marker>
@@ -204,7 +203,7 @@
 </defs>
 <rect x="20" y="16" width="960" height="420" rx="26" fill="#eef0fd" stroke="#4c5fd5" stroke-width="2" stroke-dasharray="8 6"/>
 <text x="44" y="48" class="looplbl">THE LOOP</text>
-<text x="168" y="48" class="loopsub">repeat steps 6 to 9 until the score meets the ship bar</text>
+<text x="168" y="48" class="loopsub">repeat steps 8 to 11 until the score meets the ship bar</text>
 <g fill="none" stroke="#4c5fd5" stroke-width="4" marker-end="url(#ar)">
 <path d="M236,132 L270,132"/>
 <path d="M470,132 L504,132"/>
@@ -215,31 +214,31 @@
 <text x="540" y="246" text-anchor="middle" class="loopico">&#8635;</text>
 <text x="540" y="268" text-anchor="middle" class="sm" fill="#4c5fd5" font-weight="700">REPEAT</text></g>
 <path d="M980,132 L1040,132" fill="none" stroke="#7b86a6" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#ag)"/>
-<g><rect x="36" y="88" width="200" height="88" rx="12" fill="#fff" stroke="#2f6fdd" stroke-width="2"/>
-<circle cx="62" cy="132" r="15" fill="#2f6fdd"/><text x="62" y="137" text-anchor="middle" class="num">6</text>
+<g><rect x="36" y="88" width="200" height="88" rx="12" fill="#fff" stroke="#1f9d63" stroke-width="2"/>
+<circle cx="62" cy="132" r="15" fill="#1f9d63"/><text x="62" y="137" text-anchor="middle" class="num">8</text>
 <text x="86" y="122" class="ttl">Profile the agent</text><text x="86" y="140" class="sm">Type, success criteria,</text><text x="86" y="156" class="sm">failure modes</text></g>
-<g><rect x="270" y="88" width="200" height="88" rx="12" fill="#fff" stroke="#2f6fdd" stroke-width="2"/>
-<circle cx="296" cy="132" r="15" fill="#2f6fdd"/><text x="296" y="137" text-anchor="middle" class="num">7</text>
-<text x="320" y="122" class="ttl">Pick test categories</text><text x="320" y="140" class="sm">The stimulation tests</text><text x="320" y="156" class="sm">that fit this agent</text></g>
-<g><rect x="504" y="88" width="200" height="88" rx="12" fill="#fff" stroke="#2f6fdd" stroke-width="2"/>
-<circle cx="530" cy="132" r="15" fill="#2f6fdd"/><text x="530" y="137" text-anchor="middle" class="num">8</text>
-<text x="554" y="122" class="ttl">Run the tests</text><text x="554" y="140" class="sm">Coding agent runs them</text><text x="554" y="156" class="sm">and sends traces back</text></g>
-<g><rect x="738" y="88" width="200" height="88" rx="12" fill="#fff" stroke="#2f6fdd" stroke-width="2"/>
-<circle cx="764" cy="132" r="15" fill="#2f6fdd"/><text x="764" y="137" text-anchor="middle" class="num">9</text>
-<text x="788" y="122" class="ttl">Score the tests</text><text x="788" y="140" class="sm">Improvements are</text><text x="788" y="156" class="sm">generated</text></g>
+<g><rect x="270" y="88" width="200" height="88" rx="12" fill="#fff" stroke="#1f9d63" stroke-width="2"/>
+<circle cx="296" cy="132" r="15" fill="#1f9d63"/><text x="296" y="137" text-anchor="middle" class="num">9</text>
+<text x="320" y="122" class="ttl">Make the benchmark</text><text x="320" y="140" class="sm">Tasks and expected</text><text x="320" y="156" class="sm">outcomes for the agent</text></g>
+<g><rect x="504" y="88" width="200" height="88" rx="12" fill="#fff" stroke="#1f9d63" stroke-width="2"/>
+<circle cx="530" cy="132" r="15" fill="#1f9d63"/><text x="530" y="137" text-anchor="middle" class="num">10</text>
+<text x="554" y="122" class="ttl">Run the benchmark</text><text x="554" y="140" class="sm">Coding agent runs it and</text><text x="554" y="156" class="sm">sends traces back</text></g>
+<g><rect x="738" y="88" width="200" height="88" rx="12" fill="#fff" stroke="#1f9d63" stroke-width="2"/>
+<circle cx="764" cy="132" r="15" fill="#1f9d63"/><text x="764" y="137" text-anchor="middle" class="num">11</text>
+<text x="788" y="122" class="ttl">Grade task by task</text><text x="788" y="140" class="sm">Improvements are</text><text x="788" y="156" class="sm">generated</text></g>
 <g><rect x="1040" y="80" width="290" height="104" rx="12" fill="#fff" stroke="#7a5bd0" stroke-width="2"/>
-<circle cx="1066" cy="132" r="15" fill="#7a5bd0"/><text x="1066" y="137" text-anchor="middle" class="num">11</text>
+<circle cx="1066" cy="132" r="15" fill="#7a5bd0"/><text x="1066" y="137" text-anchor="middle" class="num">14</text>
 <text x="1090" y="118" class="ttl">See the gains</text><text x="1090" y="136" class="sm">Measurable improvements</text><text x="1090" y="152" class="sm">by category, with a</text><text x="1090" y="168" class="sm">cost function</text></g>
 <path d="M1185,184 L1185,268" fill="none" stroke="#7a5bd0" stroke-width="4" marker-end="url(#ap)"/>
 <g><rect x="1040" y="268" width="290" height="104" rx="12" fill="#fff" stroke="#7a5bd0" stroke-width="2"/>
-<circle cx="1066" cy="320" r="15" fill="#7a5bd0"/><text x="1066" y="325" text-anchor="middle" class="num">12</text>
+<circle cx="1066" cy="320" r="15" fill="#7a5bd0"/><text x="1066" y="325" text-anchor="middle" class="num">15</text>
 <text x="1090" y="306" class="ttl">Report generated</text><text x="1090" y="324" class="sm">For the organization and</text><text x="1090" y="340" class="sm">all of their agents</text></g>
 <path d="M838,436 L838,470" fill="none" stroke="#7b86a6" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#ag)"/>
-<g><rect x="698" y="470" width="280" height="92" rx="12" fill="#fff" stroke="#2f6fdd" stroke-width="2"/>
-<circle cx="724" cy="516" r="15" fill="#2f6fdd"/><text x="724" y="521" text-anchor="middle" class="num">10</text>
-<text x="748" y="502" class="ttl">CI go / no-go</text><text x="748" y="520" class="sm">CLI reports simulation</text><text x="748" y="536" class="sm">results only, MCP still works</text></g>
+<g><rect x="618" y="470" width="400" height="92" rx="12" fill="#fff" stroke="#1f9d63" stroke-width="2"/>
+<circle cx="644" cy="516" r="15" fill="#1f9d63"/><text x="644" y="521" text-anchor="middle" class="num">17</text>
+<text x="668" y="506" class="ttl">CI check blocks the release</text><text x="668" y="524" class="sm">Fails the build when the gate (16)</text><text x="668" y="540" class="sm">is closed or stimulation fails</text></g>
 </svg></div>
-    <div class="legend"><span><i style="background:#2f6fdd"></i>Next: Trident sign-in (1), stimulation testing (6 to 9) and CI go / no-go (10)</span><span><i style="background:#1f9d63"></i>Now: steps 2 to 5, including the quality gate (4)</span><span><i style="background:#7a5bd0"></i>Later: gains and reporting (11 and 12)</span><span><i style="background:#4c5fd5;height:4px"></i>Loop path</span></div>
+    <div class="legend"><span><i style="background:#1f9d63"></i>Now: self-serve onboarding (5, 1, 2, 3), stimulation testing (8 to 11), quality gate (16) and CI check (17)</span><span><i style="background:#2f6fdd"></i>Next: workflow view (4)</span><span><i style="background:#7a5bd0"></i>Later: gains and reporting (14 and 15)</span><span><i style="background:#4c5fd5;height:4px"></i>Loop path</span></div>
   </section>
 
   <!-- ================= BOARD ================= -->
@@ -248,76 +247,126 @@
 
   <section class="board">
 
-    <!-- ============ NOW ============ -->
     <div class="col now">
-      <div class="col-head"><h2>Now</h2><p>4 themes &middot; 7 features</p></div>
+      <div class="col-head"><h2>Now</h2><p>4 themes &middot; 17 features</p></div>
 
       <div class="card theme">
-        <h3>Improved onboarding</h3>
-        <p class="what">The first session, from sign-in to a first score, where every screen has one next action. Steps 2 and 3. First login with no data goes straight to the MCP connection step, a waiting screen holds until auth completes, and the user is guided to the first score and advice.</p>
+        <h3>Stimulation testing</h3>
+        <p class="what">AgentScore tests an agent by stimulating it, so a user does not wait for organic traces. Three stages that can overlap: task-based grading, benchmark dataset generation, and stimulation runs (synthetic tasks first, then a mock environment of tools and APIs). Steps 8 to 11. The user's coding agent pulls the suite through the MCP and runs it. <b>Moved from Next to Now on 11-30: the number one priority.</b></p>
         <details>
           <summary>Why it matters</summary>
-          <p>The persona can create agents and does not know how to configure traces. A screen with several ways forward loses them before the first score. Self-service onboarding is a High ask from Wolters Kluwer and L'Oreal. Labs graduation criterion 1 is real active use, which depends on people reaching a score quickly. The 11-11 sync made the HTML mock the base for the engineer's spec. Still open: verdict names differ by screen.</p>
+          <p>Scenario bank and stimulation testing is the top High ask across Meta (x2), L'Oreal, Tritusa, Eaton, PG&amp;E, and Accenture, and the pivotal gap for the Meta POC. Eaton's High ask for a golden dataset up front (backend only today) is the benchmark stage, and Tritusa curates golden sets from real traces only. ATA read 88% ready to ship while completing the task about 40% of the time (Internal Feedback Log), the case for task-based grading. Organic traces cannot show an agent will never leak PII, so it has to be prompted with test inputs. The differentiator is the knowledge base of failure modes by agent type, not the mechanics.</p>
         </details>
-        <div class="goal"><b>Goal:</b> a user always knows the single next action, and reaches one score and one verdict for an agent they already run.</div>
+        <div class="goal"><b>Goal:</b> an agent is profiled, given a generated benchmark, run by the user's coding agent, graded task by task, and improved from the results, with a pass / fail a pipeline can read.</div>
         <ul class="features">
+          <li>
+            <div class="t">Task-based grading <span class="badge">Step 11, stage 1</span></div>
+            <div class="d">Grade whether the agent completed the task against an expected outcome, not only trace-level signals. Rolls into the score and verdict.</div>
+            <div class="jira"><span class="none">Jira not yet checked (new on 11-30)</span></div>
+          </li>
+          <li>
+            <div class="t">Benchmark dataset generation <span class="badge">Step 9, stage 2</span></div>
+            <div class="d">AgentScore generates tasks and expected outcomes from the agent's profile, traces and evals, and accepts a user-uploaded golden set (Eaton). Versioned per agent and reusable across revisions.</div>
+            <div class="jira"><span class="none">Jira not yet checked (new on 11-30)</span></div>
+          </li>
+          <li>
+            <div class="t">Stimulation runs <span class="badge">Step 10, stage 3</span></div>
+            <div class="d">The benchmark is run against the agent: synthetic tasks pulled through the MCP by the coding agent, then a mock environment with mock tools and APIs. Tests and results are stored per agent and linked.</div>
+            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-15845">AI-15845</a><a href="https://tricentis.atlassian.net/browse/AI-15846">AI-15846</a><a href="https://tricentis.atlassian.net/browse/AI-15847">AI-15847</a><a href="https://tricentis.atlassian.net/browse/AI-15848">AI-15848</a><a href="https://tricentis.atlassian.net/browse/AI-15849">AI-15849</a><span class="gap">Runner stories predate the coding-agent decision</span><span class="none">mock environment: not yet checked</span></div>
+          </li>
+          <li>
+            <div class="t">Agent profiling prompt <span class="badge">Step 8</span></div>
+            <div class="d">Agent reports its type, success criteria, and common failure modes, which drives what the benchmark covers.</div>
+            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-15844">AI-15844</a></div>
+          </li>
+          <li>
+            <div class="t">Category-based test coverage <span class="badge">Step 9</span></div>
+            <div class="d">Compliance, security and PII, safety and harm, functional, usability, bias, robustness, multi-agent, MCP, cost and efficiency.</div>
+            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-15851">AI-15851</a><a href="https://tricentis.atlassian.net/browse/AI-15852">AI-15852</a><a href="https://tricentis.atlassian.net/browse/AI-15853">AI-15853</a><a href="https://tricentis.atlassian.net/browse/AI-15854">AI-15854</a><a href="https://tricentis.atlassian.net/browse/AI-15855">AI-15855</a></div>
+          </li>
+          <li>
+            <div class="t">Stimulation scoring and improvements <span class="badge">Step 11</span></div>
+            <div class="d">Results are scored and improvements generated.</div>
+            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-15856">AI-15856</a><a href="https://tricentis.atlassian.net/browse/AI-15857">AI-15857</a></div>
+          </li>
+          <li>
+            <div class="t">Safety gate on stimulation results <span class="badge">Steps 9, 11</span></div>
+            <div class="d">A stimulation run carries its own pass / fail on the safety findings it produced. Separate from the quality gate, which reads scored production traces.</div>
+            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-15853">AI-15853</a><a href="https://tricentis.atlassian.net/browse/AI-15856">AI-15856</a></div>
+          </li>
+        </ul>
+        <div class="risk"><b>Dispute risk:</b> the mock environment is much larger than synthetic tasks, so it is staged last inside this theme. Now means task grading, datasets and synthetic-task runs first. Engineering capacity for all of it is not confirmed.</div>
+      </div>
+
+      <div class="card theme">
+        <h3>Quality gate</h3>
+        <p class="what">Each agent gets one gate (open, closed, or not enough data) from conditions the customer chooses over scored traces. Failing traces are flagged. Step 16. The 11-30 changes: make it simple to use, and let it block shipping, first as a CI pass / fail check (step 17).</p>
+        <details>
+          <summary>Why it matters</summary>
+          <p>The verdict is a weighted average, so one trace that leaks personal data barely moves it. The CI/CD gate row (High, Eaton, Accenture, LGT Financial) asks to block a release below a threshold, with version-aware comparison. Accenture's override row asks to block a serious violation even when the average passes. Georgie Zaguirre asked for a security gate (Internal Feedback Log, High), and Tritusa for safety findings on 11-10. The first release shipped a lot of surface (the 26-screen mockup), so simplifying it is the 11-30 ask.</p>
+        </details>
+        <div class="goal"><b>Goal:</b> a user can say "this must never fail" about a check, set it up in a few steps, and have their pipeline stop when the gate is closed.</div>
+        <ul class="features">
+          <li>
+            <div class="t">Simpler gate setup <span class="badge">Step 16</span></div>
+            <div class="d">A shorter path to a working gate: ready-made starting points, plain-language conditions, fewer concepts on first use. The first screen asks for one choice.</div>
+            <div class="jira"><span class="none">Jira not yet checked (new on 11-30)</span></div>
+          </li>
+          <li>
+            <div class="t">Gate conditions and gate state <span class="badge">Step 16</span></div>
+            <div class="d">Share of flagged traces (with an "any single trace" preset), a floor on an eval, dimension or overall score, and a drop from the previous revision. Merges the internal security gate ask.</div>
+            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-17189">AI-17189</a><span class="gap">Brief only: no epic or build stories</span></div>
+          </li>
+          <li>
+            <div class="t">Flags, acknowledge and override</div>
+            <div class="d">A flagged trace shows the condition, score and judge's reason. Acknowledge a false alarm, or override a closed gate, with a required reason.</div>
+            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-17189">AI-17189</a></div>
+          </li>
+          <li>
+            <div class="t">Tenant-level conditions and templates</div>
+            <div class="d">Mandatory tenant conditions from the back office. Privacy, security and safety templates. Authoring in a form or through the chat assistant.</div>
+            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-17189">AI-17189</a></div>
+          </li>
+          <li>
+            <div class="t">Gate history and read surfaces</div>
+            <div class="d">Every change recorded with its evidence. Readable in the app, back office, customer app API, MCP and the AI Workspace internal API.</div>
+            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-17189">AI-17189</a></div>
+          </li>
+          <li>
+            <div class="t">CI check that blocks the release <span class="badge">Step 17</span></div>
+            <div class="d">A pass / fail check a pipeline runs, non-zero when the gate is closed or stimulation results fail. Version-aware comparison (v2 must clear 90 if v1 shipped at 95). The CLI wraps the MCP. Moved up from Next, and now also reads the gate state.</div>
+            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-15850">AI-15850</a><span class="none">widened scope: not yet checked</span></div>
+          </li>
+        </ul>
+        <div class="risk"><b>Dispute risk:</b> the approved v1 brief ruled out a key-authenticated CI API and native CI integrations, and this reopens that. Georgie's "cannot be marked ready to ship" (gate to verdict) is a different link and is not in this entry. Deploy-time or runtime blocking is not planned.</div>
+      </div>
+
+      <div class="card theme">
+        <h3>Self-serve onboarding</h3>
+        <p class="what">A new user gets from first interest to a first score without waiting for a person: Tricentis One sign-in (the prerequisite), self-serve signup with no manual approval of Labs signups, and the guided first session. Steps 5, 1, 2, 3. Merges Improved onboarding and Tricentis identity. <b>Tricentis One sign-in moved from Next to Now on 11-30.</b></p>
+        <details>
+          <summary>Why it matters</summary>
+          <p>The top of the funnel is bottlenecked on people. The Labs inbox has 167 notifications from 2026-08-19 to 2026-11-10, and Labs graduation criterion 1 is real active use, which only Tritusa shows. Self-service onboarding is a High ask from Wolters Kluwer, L'Oreal and Accenture, and L'Oreal could not ingest without the Workspace admin team. The persona does not know how to configure traces, so a screen with several ways forward loses them before the first score.</p>
+        </details>
+        <div class="goal"><b>Goal:</b> a user signs up, signs in with their Tricentis account, connects an agent, and reaches one score and one verdict, with one obvious next action and no person in the loop.</div>
+        <ul class="features">
+          <li>
+            <div class="t">Tricentis One sign-in <span class="badge">Step 1</span></div>
+            <div class="d">Tricentis identity replaces Tosca Cloud sign-in. Tenant login-or-create from the old sign-in stays shipped. Earlier entries call it Trident.</div>
+            <div class="jira"><span class="gap">No Jira found</span><a class="done" href="https://tricentis.atlassian.net/browse/AI-12369">AI-12369 done</a><span class="none">the Okta sign-in being replaced</span></div>
+          </li>
+          <li>
+            <div class="t">Self-serve signup, no manual approval <span class="badge">Step 5</span></div>
+            <div class="d">A new user creates their own account and tenant from the Labs signup. The manual step of approving or inviting each signup is removed. Needs Tricentis One sign-in.</div>
+            <div class="jira"><span class="none">Jira not yet checked (new on 11-30)</span></div>
+          </li>
           <li>
             <div class="t">Guided first session <span class="badge">Steps 2, 3</span></div>
             <div class="d">Connect on first login, a waiting screen until MCP auth completes, progress to about 20 traces, then the score, an Improve button and plain-language advice, in the web app and in the coding agent's thread. No trace setup, profile picking, or eval writing on this path.</div>
             <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-17229">AI-17229</a><a href="https://tricentis.atlassian.net/browse/AI-17230">AI-17230</a><a href="https://tricentis.atlassian.net/browse/AI-16010">AI-16010</a><a href="https://tricentis.atlassian.net/browse/AI-16011">AI-16011</a><span class="none">epic AI-15150</span><span class="gap">One verdict vocabulary: no Jira</span></div>
           </li>
         </ul>
-      </div>
-
-      <div class="card theme">
-        <h3>Quality gate</h3>
-        <p class="what">Each agent gets one gate (open, closed, or not enough data) from conditions the customer chooses over scored traces. Failing traces are flagged. Signal only: it never blocks a deploy and never changes the verdict. Step 4. New on 11-11.</p>
-        <details>
-          <summary>Why it matters</summary>
-          <p>The verdict is a weighted average, so one trace that leaks personal data barely moves it. Georgie Zaguirre asked for a security gate after ATA read 88% ready to ship while completing tasks correctly about 40% of the time (Internal Feedback Log, High). Tritusa asked for safety findings and company guardrails on 11-10 (compliance row, High, x2). The CI/CD gate row (High, Eaton and Accenture) is the strongest demand for a pass / fail. The brief is approved and coding starts after product review.</p>
-        </details>
-        <div class="goal"><b>Goal:</b> a user can say "this must never fail" about a check and get a clear open or closed answer that names the failing condition and links to the traces.</div>
-        <ul class="features">
-          <li>
-            <div class="t">Gate conditions and gate state <span class="badge">Step 4</span></div>
-            <div class="d">Share of flagged traces (with an "any single trace" preset), a floor on an eval, dimension or overall score, and a drop from the previous revision. Merges the internal security gate ask.</div>
-            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-17189">AI-17189</a><span class="gap">Brief only: no epic or build stories</span></div>
-          </li>
-          <li>
-            <div class="t">Flags, acknowledge and override</div>
-            <div class="d">A flagged trace shows the condition, score and judge's reason, and trace lists filter to flags. Acknowledge a false alarm, or override a closed gate, with a required reason.</div>
-            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-17189">AI-17189</a></div>
-          </li>
-          <li>
-            <div class="t">Tenant-level conditions and templates</div>
-            <div class="d">Mandatory tenant conditions from the back office. Shipped privacy, security and safety templates. Authoring in a form or through the chat assistant behind the approval card.</div>
-            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-17189">AI-17189</a></div>
-          </li>
-          <li>
-            <div class="t">Gate history and read surfaces</div>
-            <div class="d">Every change recorded with its evidence. Readable in the app, back office, customer app API, MCP and the AI Workspace internal API. Adds "start a revision" to the customer app.</div>
-            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-17189">AI-17189</a></div>
-          </li>
-        </ul>
-        <div class="risk"><b>Dispute risk:</b> v1 has no CI API and no native CI integration, so Eaton's and Accenture's "block the release in CI" is not met here. Georgie's "cannot be marked ready to ship" is not met either: the gate stays separate from the verdict, as the brief decides.</div>
-      </div>
-
-      <div class="card theme">
-        <h3>Workflow management</h3>
-        <p class="what">A multi-agent flow is shown as one workflow. Step 5.</p>
-        <details>
-          <summary>Why it matters</summary>
-          <p>Evaluating a group or hierarchy of agents is a High ask from Meta, Wolters Kluwer, Aptiv, Eaton, and Accenture. Aptiv asked to store and score a workflow as a whole. Accenture marked multi-agent workflow testing as priority 1. This theme is the showing and grouping.</p>
-        </details>
-        <div class="goal"><b>Goal:</b> a user who runs several agents together sees that flow as one workflow.</div>
-        <ul class="features">
-          <li>
-            <div class="t">Workflow-level grouping <span class="badge">Step 5</span></div>
-            <div class="d">Multi-agent flows are grouped and shown as one workflow.</div>
-            <div class="jira"><span class="gap">No Jira found</span></div>
-          </li>
-        </ul>
-        <div class="risk"><b>Dispute risk:</b> session grouping stays Next. It rolls one agent's traces into a task. Scoring or testing the workflow is a wider ask than showing the group.</div>
+        <div class="risk"><b>Dispute risk:</b> identity was estimated at probably not ready until Q1 2027. If it slips, self-serve signup slips with it and the guided first session ships on the existing sign-in. Removing manual approval needs abuse and cost controls, since scoring has a real cost.</div>
       </div>
 
       <div class="card theme">
@@ -338,51 +387,25 @@
       </div>
     </div>
 
-    <!-- ============ NEXT ============ -->
     <div class="col next">
-      <div class="col-head"><h2>Next</h2><p>5 themes &middot; 12 features</p></div>
+      <div class="col-head"><h2>Next</h2><p>5 themes &middot; 8 features</p></div>
 
       <div class="card theme">
-        <h3>Stimulation testing</h3>
-        <p class="what">AgentScore profiles an agent, generates targeted tests from its traces and evals, has them run, and scores the results, so a user can test without waiting for organic traces. Steps 6 to 10. On 11-11 the sync decided the user's coding agent pulls the suite through the MCP and runs it, with a CLI as the optional happy path.</p>
+        <h3>Workflow management</h3>
+        <p class="what">A multi-agent flow is shown as one workflow. Step 4. Moved from Now to Next on 11-30 to make room for the three new Now bets.</p>
         <details>
           <summary>Why it matters</summary>
-          <p>Scenario bank and simulation testing is the top High ask across Meta (x2), L'Oreal, Tritusa, Eaton, PG&amp;E, and Accenture, and the pivotal gap for the Meta POC. On 11-10 Tritusa asked for safety findings: organic traces cannot show an agent will never leak PII, so it has to be prompted with test inputs. The differentiator is the knowledge base of failure modes by agent type, not the test mechanics.</p>
+          <p>Evaluating a group or hierarchy of agents is a High ask from Meta, Wolters Kluwer, Aptiv, Eaton, and Accenture. Aptiv asked to store and score a workflow as a whole. Accenture marked multi-agent workflow testing as priority 1. This theme is the showing and grouping.</p>
         </details>
-        <div class="goal"><b>Goal:</b> an agent is profiled, given the test categories that fit it, tested by the user's coding agent, and scored, with improvements and a go / no-go a pipeline can read.</div>
+        <div class="goal"><b>Goal:</b> a user who runs several agents together sees that flow as one workflow.</div>
         <ul class="features">
           <li>
-            <div class="t">Agent profiling prompt <span class="badge">Step 6</span></div>
-            <div class="d">Agent reports its type, success criteria, and common failure modes.</div>
-            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-15844">AI-15844</a></div>
-          </li>
-          <li>
-            <div class="t">Category-based test selection <span class="badge">Step 7</span></div>
-            <div class="d">Compliance, security and PII, safety and harm, functional, usability, bias, robustness, multi-agent, MCP, cost and efficiency.</div>
-            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-15851">AI-15851</a><a href="https://tricentis.atlassian.net/browse/AI-15852">AI-15852</a><a href="https://tricentis.atlassian.net/browse/AI-15853">AI-15853</a><a href="https://tricentis.atlassian.net/browse/AI-15854">AI-15854</a><a href="https://tricentis.atlassian.net/browse/AI-15855">AI-15855</a></div>
-          </li>
-          <li>
-            <div class="t">Test suite through the MCP, run by the coding agent <span class="badge">Step 8</span></div>
-            <div class="d">The user's coding agent pulls the suite, runs it, and sends traces back. Tests and results are stored per agent and linked, so they re-run like unit tests.</div>
-            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-15845">AI-15845</a><a href="https://tricentis.atlassian.net/browse/AI-15846">AI-15846</a><a href="https://tricentis.atlassian.net/browse/AI-15847">AI-15847</a><a href="https://tricentis.atlassian.net/browse/AI-15848">AI-15848</a><a href="https://tricentis.atlassian.net/browse/AI-15849">AI-15849</a><span class="gap">Runner stories predate the coding-agent decision</span></div>
-          </li>
-          <li>
-            <div class="t">Stimulation scoring and improvements <span class="badge">Step 9</span></div>
-            <div class="d">Results are scored and improvements generated.</div>
-            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-15856">AI-15856</a><a href="https://tricentis.atlassian.net/browse/AI-15857">AI-15857</a></div>
-          </li>
-          <li>
-            <div class="t">Safety gate on simulation results <span class="badge">Steps 7, 9</span></div>
-            <div class="d">A simulation run carries its own pass / fail on the safety findings it produced. Separate from the quality gate, which reads scored production traces.</div>
-            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-15853">AI-15853</a><a href="https://tricentis.atlassian.net/browse/AI-15856">AI-15856</a></div>
-          </li>
-          <li>
-            <div class="t">CI go / no-go through a CLI <span class="badge">Step 10</span></div>
-            <div class="d">A CLI that wraps the MCP runs the simulation tests and returns go / no-go from the simulation results only. The MCP-only route keeps working.</div>
-            <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-15850">AI-15850</a></div>
+            <div class="t">Workflow-level grouping <span class="badge">Step 4</span></div>
+            <div class="d">Multi-agent flows are grouped and shown as one workflow.</div>
+            <div class="jira"><span class="gap">No Jira found</span></div>
           </li>
         </ul>
-        <div class="risk"><b>Dispute risk:</b> the High demand would support Now. It stays Next because the current bet is the guided first session and the quality gate. The CLI reports simulation results only, not the quality gate state.</div>
+        <div class="risk"><b>Dispute risk:</b> five accounts asked for this, so the move down is a capacity call, not a demand call. Stimulation runs with a mock environment (Now) are a prerequisite for testing a workflow end to end. Scoring or testing the workflow is a wider ask than showing the group.</div>
       </div>
 
       <div class="card theme">
@@ -410,7 +433,7 @@
             <div class="jira"><span class="gap">No Jira found</span><span class="none">AI-15177 covers error messages only</span></div>
           </li>
         </ul>
-        <div class="risk"><b>Dispute risk:</b> the failure summary is rated High internally, and the guided first session now ends on "score and advice". If the advice must be readable for step 3, the summary belongs on Now.</div>
+        <div class="risk"><b>Dispute risk:</b> the failure summary is rated High internally, and the guided first session now ends on "score and advice". If the advice must be readable for step 3, the summary belongs on Now, inside Self-serve onboarding.</div>
       </div>
 
       <div class="card theme">
@@ -418,7 +441,7 @@
         <p class="what">A hybrid scorer. JEV runs where it applies. The fuller judge runs where it does not. The point is less scoring time and less scoring cost.</p>
         <details>
           <summary>Why it matters</summary>
-          <p>Scoring cost and latency cap how often a user can run, and how many agents a tenant can keep on a score. A cheaper model on the cases it can decide keeps the fuller judge for the cases that need it.</p>
+          <p>Scoring cost and latency cap how often a user can run, and how many agents a tenant can keep on a score. A cheaper model on the cases it can decide keeps the fuller judge for the cases that need it. Stimulation testing (Now) multiplies the number of scored runs, and self-serve signup raises cost exposure.</p>
         </details>
         <div class="goal"><b>Goal:</b> each eval uses the cheaper model when that model is fit for the check, and the judge when it is not.</div>
         <ul class="features">
@@ -428,7 +451,7 @@
             <div class="jira"><span class="gap">No Jira found</span></div>
           </li>
         </ul>
-        <div class="risk"><b>Dispute risk:</b> what JEV expands to is unconfirmed. This card treats it as a cheaper decision model beside the current judge.</div>
+        <div class="risk"><b>Dispute risk:</b> with stimulation runs and self-serve both on Now, cost may force this up. What JEV expands to is unconfirmed. This card treats it as a cheaper decision model beside the current judge.</div>
       </div>
 
       <div class="card theme">
@@ -436,7 +459,7 @@
         <p class="what">Related traces from one agent are grouped into a task or conversation, and the score covers that whole session. The per-agent scorecard is marked done.</p>
         <details>
           <summary>Why it matters</summary>
-          <p>A score on one trace misses a multi-step task. The August 24 working session called session-based scoring one of the two highest-priority product gaps. Workflow-level grouping is Now and is a different cut.</p>
+          <p>A score on one trace misses a multi-step task. The August 24 working session called session-based scoring one of the two highest-priority product gaps. Task-based grading (Now) covers the benchmark case, not organic traces. Workflow-level grouping is also Next and is a different cut.</p>
         </details>
         <div class="goal"><b>Goal:</b> a user can score a whole task or conversation, not only a single trace.</div>
         <ul class="features">
@@ -447,27 +470,30 @@
           </li>
         </ul>
       </div>
-
       <div class="card theme">
-        <h3>Tricentis identity</h3>
-        <p class="what">Sign-in through Tricentis identity (Trident). Step 1. This replaces Tosca Cloud sign-in. Probably not ready until Q1 2027.</p>
+        <h3>Platform integrations</h3>
+        <p class="what">Connect agents that live on other platforms without the user building trace export. First platform: Microsoft Copilot (Copilot Studio agents). New on 11-30.</p>
         <details>
           <summary>Why it matters</summary>
-          <p>Sign-in is the front door of the first session. Merito still has an open question on whether a Tosca Cloud tenant is required for auth. Trident makes the account a user already has the way in.</p>
+          <p>Tritusa asked for native connectors for Microsoft Copilot and SAP Joule (Medium, 11-10), and Andrew offered a custom connector. Copilot Studio is stated by two of the 11 accounts we have spoken to, Aptiv and Tritusa. Aptiv's no-exportable-traces row, Workday's Agentforce row and Eaton's Azure AI Foundry row are related. Self-serve onboarding makes a connector more valuable, since a new user on Copilot Studio has no easy way to send traces.</p>
         </details>
-        <div class="goal"><b>Goal:</b> a user signs in with Trident and lands in AgentScore with one obvious next action.</div>
+        <div class="goal"><b>Goal:</b> a Copilot Studio user connects their agent in a few steps and gets a score without writing instrumentation.</div>
         <ul class="features">
           <li>
-            <div class="t">Trident sign-in <span class="badge">Step 1</span></div>
-            <div class="d">Tricentis identity replaces Tosca Cloud sign-in. Tenant login-or-create from the old sign-in stays shipped.</div>
-            <div class="jira"><span class="gap">No Jira found</span><a class="done" href="https://tricentis.atlassian.net/browse/AI-12369">AI-12369 done</a><span class="none">the Okta sign-in being replaced</span></div>
+            <div class="t">Microsoft Copilot connector</div>
+            <div class="d">Connect Copilot Studio agents so their conversations reach AgentScore as traces, offered as a connection option in the first session. Starts with a spike on what telemetry Copilot Studio exposes.</div>
+            <div class="jira"><span class="none">Jira not yet checked (new on 11-30)</span></div>
+          </li>
+          <li>
+            <div class="t">Further platform connectors</div>
+            <div class="d">Once the Copilot pattern is proven. Candidates: SAP Joule, Salesforce Agentforce, Azure AI Foundry and Palantir Foundry, platform-managed agents with no exportable traces. Not committed or sequenced.</div>
+            <div class="jira"><span class="none">Jira not yet checked (new on 11-30)</span></div>
           </li>
         </ul>
-        <div class="risk"><b>Dispute risk:</b> this swaps the identity provider. It does not reopen tenant provisioning, joining a tenant, or AI Workspace tenant reconciliation.</div>
+        <div class="risk"><b>Dispute risk:</b> this is a single-account Medium ask today. Whether Copilot Studio exposes enough telemetry for scoring is not confirmed, so it may start as a spike.</div>
       </div>
     </div>
 
-    <!-- ============ LATER ============ -->
     <div class="col later">
       <div class="col-head"><h2>Later</h2><p>4 themes &middot; 9 features</p></div>
 
@@ -486,7 +512,7 @@
             <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-11914">AI-11914</a></div>
           </li>
         </ul>
-        <div class="risk"><b>Dispute risk:</b> if regulated beta accounts need this before onboarding, it moves up.</div>
+        <div class="risk"><b>Dispute risk:</b> with self-serve signup on Now, unvetted users send traces without a person checking their data. If regulated beta accounts need this before onboarding, or exposure rises, it moves up.</div>
       </div>
 
       <div class="card theme">
@@ -524,7 +550,7 @@
 
       <div class="card theme">
         <h3>Quantitative cost function</h3>
-        <p class="what">Measurable improvements by category, each with a cost impact, backed by a quantitative model that puts a dollar or risk value on each. Step 11.</p>
+        <p class="what">Measurable improvements by category, each with a cost impact, backed by a quantitative model that puts a dollar or risk value on each. Step 14.</p>
         <details>
           <summary>Why it matters</summary>
           <p>Showing impact such as "saves $X in token spend" proves the value of each improvement. A quantitative model makes those numbers defensible for the person who makes the final ship call.</p>
@@ -532,7 +558,7 @@
         <div class="goal"><b>Goal:</b> every improvement carries a calculated cost or risk value the user can trust and compare.</div>
         <ul class="features">
           <li>
-            <div class="t">Measurable improvements by category <span class="badge">Step 11</span></div>
+            <div class="t">Measurable improvements by category <span class="badge">Step 14</span></div>
             <div class="d">Improvements by category with cost impact, e.g. "saves $X in token spend" or "avoided a GDPR violation."</div>
             <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-15833">AI-15833</a><span class="gap">Epic has no stories</span><span class="none">AI-11896 is billing, not this value</span></div>
           </li>
@@ -546,7 +572,7 @@
 
       <div class="card theme">
         <h3>Tenant-wide agent reporting</h3>
-        <p class="what">Generate a report for the organization covering all agents in a tenant. Step 12.</p>
+        <p class="what">Generate a report for the organization covering all agents in a tenant. Step 15.</p>
         <details>
           <summary>Why it matters</summary>
           <p>The person who decides what ships needs one view across every agent, not one report per agent.</p>
@@ -554,7 +580,7 @@
         <div class="goal"><b>Goal:</b> a user generates a single report for all agents in their tenant.</div>
         <ul class="features">
           <li>
-            <div class="t">Report generation for all agents in a tenant <span class="badge">Step 12</span></div>
+            <div class="t">Report generation for all agents in a tenant <span class="badge">Step 15</span></div>
             <div class="d">One report covering every agent in the tenant.</div>
             <div class="jira"><a href="https://tricentis.atlassian.net/browse/AI-15834">AI-15834</a><span class="gap">Epic has no stories</span></div>
           </li>
@@ -565,7 +591,7 @@
   </section>
 
   <footer>
-    Last updated 11-11-2026 from <a href="2026-11-11-agentscore-beta-roadmap.md">2026-11-11-agentscore-beta-roadmap.md</a>. Jira checked 11-11-2026: see <a href="../jira-alignment/2026-11-11-agentscore-beta-roadmap-jira.md">the Jira alignment</a>. Orange tags mark gaps: no matching Jira issue, or Jira that does not cover the feature. Green tags are Done.
+    Last updated 11-30-2026 from <a href="2026-11-30-agentscore-stimulation-gate-onboarding-roadmap.md">2026-11-30-agentscore-stimulation-gate-onboarding-roadmap.md</a>. Jira was last checked 11-11-2026: see <a href="../jira-alignment/2026-11-11-agentscore-beta-roadmap-jira.md">the Jira alignment</a>. Features new on 11-30 are marked "not yet checked" until the next Jira alignment. Orange tags mark gaps: no matching Jira issue, or Jira that does not cover the feature. Green tags are Done.
   </footer>
 </div>
 

@@ -32,7 +32,6 @@ Running log of feedback from Tricentis people using AgentScore. One entry per th
   - external_termination on correctness, so a user cutting the session short is not a failure. Andrew asked whether this is presented to the user or only updates the score. Georgie: it does not need to be presented. It is an update so the LLM judge can detect abandoned sessions.
   - Classify security findings. Tag each one as prompt injection, PII, credential exposure, or path violation, with a severity.
   - Summarize failure and root-cause attribution in the UI, in plain language. She says the data is already there if you look for it. She pasted an old evalclaw per-metric block as the shape: pass or fail, metric, score, judge type, and a one-line reason. Extract:
-
     ```
     [FAIL] correctness.task_success  score=0.00  (LLM judge)
            Agent opened URL successfully but failed to complete workflow - no cookies
